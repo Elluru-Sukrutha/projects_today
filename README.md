@@ -1,3 +1,4 @@
+name:sukrutha,email:ellurusukrutha@gmail.com
  AI Fashion Assistant (Flask + Groq + Weather + Firebase)
 
  Project Overview
